@@ -1,4 +1,4 @@
-import { Send } from 'lucide-react';
+import { Smile } from 'lucide-react';
 
 interface ChatInputProps {
   input: string;
@@ -42,7 +42,7 @@ export const ChatInput = ({
             disabled={!input.trim() || isLoading}
             className="absolute p-2 text-orange-500 transition-colors -translate-y-1/2 right-2 top-1/2 hover:text-orange-400 disabled:text-gray-500 focus:outline-none"
           >
-            <Send className="w-4 h-4" />
+            <Smile className="w-4 h-4" />
           </button>
         </div>
       </form>
