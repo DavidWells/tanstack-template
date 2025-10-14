@@ -1,4 +1,4 @@
-# TanStack Chat Template
+# Ai Chat Template
 
 ![TanStack Starter Preview](tanstack-starter-preview.jpg)
 
